@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anime Portfolio</title>
+
+<style>
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #1b2735, #090a0f);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ===== ANIME ENERGY ORBS ===== */
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.7;
+    animation: float 8s infinite alternate ease-in-out;
+}
+
+.orb.blue {
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle, #4cc9f0, transparent);
+    top: 80px;
+    left: -80px;
+}
+
+.orb.pink {
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(circle, #ff4d6d, transparent);
+    bottom: 120px;
+    right: -60px;
+}
+
+.orb.purple {
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle, #9d4edd, transparent);
+    top: 300px;
+    right: 100px;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(-40px); }
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    font-size: 46px;
+    text-align: center;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px #4cc9f0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #cbd5e1;
+    margin-bottom: 60px;
+    font-size: 18px;
+}
+
+/* ===== ANIME CARDS ===== */
+.card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
+    border-left: 4px solid #4cc9f0;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(76,201,240,0.2);
+}
+
+.card h2 {
+    color: #ffd166;
+    margin-top: 0;
+    text-shadow: 0 0 8px rgba(255,209,102,0.6);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Anime energy effects -->
+<div class="orb blue"></div>
+<div class="orb pink"></div>
+<div class="orb purple"></div>
+
+<div class="container">
+
+    <h1>SACHI NAYAK</h1>
+    <p class="subtitle">
+        「 A Student Walking the Path of Code & Creativity 」
+    </p>
+
+    <div class="card">
+        <h2>Origin Story</h2>
+        <p>
+            Every journey begins with curiosity. I am a student who stepped
+            into the world of programming with a desire to understand how
+            systems work behind the scenes. Like an anime protagonist at the
+            start of their journey, I began with simple concepts and slowly
+            developed confidence through practice and persistence.
+        </p>
+        <p>
+            I believe learning technology is similar to mastering a power —
+            it requires discipline, patience, and constant self-improvement.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Abilities & Skills</h2>
+        <p>
+            Over time, I have unlocked and strengthened several technical
+            abilities that help me build logical and visually appealing
+            projects.
+        </p>
+        <p>
+            • HTML5 – Creating strong structural foundations<br>
+            • CSS3 – Designing layouts, animations, and creative effects<br>
+            • C Programming – Developing logical thinking and problem solving<br>
+            • Git & GitHub – Managing and presenting projects professionally
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Training & Projects</h2>
+        <p>
+            My training consists of academic exercises, mini-projects, and
+            creative experiments. I have built portfolio websites, practiced
+            pattern programs in C, and explored advanced CSS designs that
+            focus on user experience and presentation.
+        </p>
+        <p>
+            Each project acts as a training arc that prepares me for more
+            complex challenges ahead.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Future Path</h2>
+        <p>
+            My objective is to evolve into a skilled software professional
+            who can design efficient, elegant, and impactful applications.
+            I aim to continuously learn new technologies and improve both my
+            technical strength and creative vision.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Contact Scroll</h2>
+        <p>
+            Email: sachi.nayak@rungta.org<br>
+            GitHub: https://github.com/nayaksachi095-afkk<br>
+            Mobile no.: +91 9406176420
+        </p>
+    </div>
+
+    <footer>
+        © 2025 | Anime-Inspired Portfolio • Crafted with Passion
+    </footer>
+
+</div>
+
+</body>
+</html>
